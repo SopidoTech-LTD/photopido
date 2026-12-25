@@ -8,6 +8,25 @@
 - [Explore all image tools](https://photopido.com/tools/)
 - [Read practical editing guides](https://photopido.com/guides/)
 
+## Real Photopido demonstrations
+
+See the product in action through original, watermarked examples. The mockups use fictional brand and contact details, and the background-removal illustration shows the actual exported cutout of a fictional product photograph.
+
+| Background removal and product photography | Logo and brand identity |
+| --- | --- |
+| <img src="photopido-background-removal.jpg" width="330" alt="Photopido product photo before and after a transparent PNG cutout"> | <img src="photopido-monogram.jpg" width="330" alt="Original Arc and Orbit editable vector logo workflow in Photopido Studio"> |
+| [Try the background remover](https://photopido.com/tools/remove-background/) | [Try the logo maker](https://photopido.com/tools/logo-maker/) |
+
+<img src="photopido-business-card.jpg" width="420" alt="Black and gold front and ivory contact side, both presented on a matched limestone business card mockup">
+
+[Explore editable business card mockups](https://photopido.com/tools/business-card-mockup/) · [Watch the Photopido introduction video](https://youtu.be/_zARaCQB-qA)
+
+## Tutorials and product updates
+
+- [Practical editing guides](GUIDES.md): product background removal, vector lettering, business card mockup, portrait retouching, and image compression.
+- [Product updates](PRODUCT-UPDATES.md): recent confirmed features and links to the live tools.
+- [Photopido's official help guides](https://photopido.com/guides/)
+
 ## What you can do
 
 | Workflow | Photopido features |
