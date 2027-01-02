@@ -26,6 +26,8 @@ See the product in action through original, watermarked examples. The mockups us
 - [Practical editing guides](GUIDES.md): product background removal, vector lettering, business card mockup, portrait retouching, and image compression.
 - [Product updates](PRODUCT-UPDATES.md): recent confirmed features and links to the live tools.
 - [Photopido's official help guides](https://photopido.com/guides/)
+- [Learning Resources](https://photopido.com/resources/): complete video lessons with matching downloadable practice files.
+- [Linked T-shirt and tote bag logo mockups](https://photopido.com/resources/linked-logo-mockups/): update one shared logo across two products; includes the full tutorial, mobile Short and 12-file practice pack.
 
 ## What you can do
 
