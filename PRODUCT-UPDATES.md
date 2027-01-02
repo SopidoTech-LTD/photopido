@@ -2,6 +2,12 @@
 
 This is a public user-facing summary of confirmed product capabilities and updates, not a source-code release log or a downloadable software distribution.
 
+## January 2, 2027
+
+- **Learning Resources:** A public index links to complete lessons that have downloadable practice files. [Browse Learning Resources](https://photopido.com/resources/).
+- **Linked logo mockup lesson:** Create a T-shirt and tote bag presentation from one editable logo, revise the shared tagline and compare the export. The dedicated Dunefin lesson includes a full tutorial, mobile Short, chapter-timed workflow, troubleshooting, and a 12-file practice pack. [Open the lesson and download the files](https://photopido.com/resources/linked-logo-mockups/).
+- **Video previews:** The lesson displays optimized thumbnails of the published YouTube videos; the optional external player loads only after the viewer chooses Play, subject to the site’s privacy controls.
+
 ## December 25, 2026
 
 - **Portrait retouching:** The homepage highlights texture-preserving skin retouching, individual blemish marking and the workflow in Studio. Keep the original photo, mark spots deliberately and preview before export. [Open Studio](https://photopido.com/editor/)
