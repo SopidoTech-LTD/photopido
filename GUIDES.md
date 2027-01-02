@@ -65,4 +65,17 @@ This is a creative photo-editing workflow, not medical advice. Obtain appropriat
 
 [Image compression guide](https://photopido.com/guides/compress-image/) · [All Photopido tools](https://photopido.com/tools/)
 
+## 6. Update linked T-shirt and tote bag logo mockups
+
+[Open the complete Dunefin lesson and practice files](https://photopido.com/resources/linked-logo-mockups/)
+
+1. Download and extract the 12-file practice pack. Open `Dunefin.photopido` in Studio and select the complete Brand logo group.
+2. Choose **Design → Linked mockup series**; select Cotton T-shirt print and Canvas tote bag, compare the preview sizes, and create an editable presentation.
+3. Select the artwork in Properties, choose **Edit artwork**, change BEACH CLUB to SURF SCHOOL, then choose **Update linked artwork**. Verify both products display the revised tagline.
+4. Download an editable project and export a PNG. Compare the results with the supplied flattened reference boards and check small lettering.
+
+The pack includes the editable starting logo, instructions, reference boards and portable artwork variants; it does not contain a ready-made editable mockup board.
+
+[Full tutorial (5:11)](https://www.youtube.com/watch?v=Pai27s9gSWo) · [Mobile Short (1:01)](https://www.youtube.com/shorts/p_i9jKBQ4sw) · [Learning Resources](https://photopido.com/resources/)
+
 For questions, visit [Photopido support](https://photopido.com/contact/). Documentation only; proprietary implementation and source code are not part of this repository.
